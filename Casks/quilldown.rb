@@ -1,6 +1,6 @@
 cask "quilldown" do
-  version "1.0.0"
-  sha256 "d19f833d845045df1544276409a3dddbae836326a08befa9548cec6f97b7ad29"
+  version "1.2.0"
+  sha256 "a666f56d918f955903ad7ee33d6eeaeeefdf7a5f1e78be27cba6f4655805a334"
 
   url "https://github.com/ysys143/quilldown/releases/download/v#{version}/Quilldown.dmg"
   name "Quilldown"
